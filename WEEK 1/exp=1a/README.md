@@ -15,3 +15,8 @@
 ![output](uname-n.png)
 ![output](uname-r.png)
 ![output](txt.png)
+![output](HOME.png)
+![output](bc.png)
+![output](ip file.png)
+![output](mancmd.png)
+![output](history.png)
